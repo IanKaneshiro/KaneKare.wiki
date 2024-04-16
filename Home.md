@@ -2,7 +2,6 @@
 
 * Needs to be responsive
 
-
 ## Tech Stack
 ### Frontend
 * Next.js
@@ -11,7 +10,7 @@
 
 ### Backend
 * Node.js 
-* PostgreSQL
+* MongoDB
 
 ### Extra tools
 * [Socket.io](http://socket.io/)
