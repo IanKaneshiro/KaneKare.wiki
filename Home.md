@@ -1,6 +1,9 @@
 # Planning App
 
 * Needs to be responsive
+* One page app that changes task based on type of day(Time of shift: e.g. AM/PM/OVERNIGHT).
+* Caregivers can check off tasks, write notes, clock in and out.
+* Admins can do everything a caregiver can do as well as add and update tasks.
 
 ## Tech Stack
 ### Frontend
