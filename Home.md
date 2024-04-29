@@ -21,8 +21,9 @@
 * Prisma ORM
 
 ## MVP
-* Timecard keeping - Punch in/Punch out
-* Shifts AM/PM/OVERNIGHT
+* Timecard keeping - Punch in/Punch out. Monday Payroll. Auto Calculate. Add to spreadsheet
+* Shifts - Caregivers can pick up open shifts and see the schedule for the week.
+
 
 ## Features
 * Timecard keeping - Punch in/Punch out
