@@ -9,7 +9,6 @@
 ### Frontend
 * Next.js
 * Tailwind CSS
-* Redux
 
 ### Backend
 * Node.js 
@@ -18,7 +17,7 @@
 ### Extra tools
 * [Socket.io](http://socket.io/)
 * AWS s3
-* Prisma ORM
+
 
 ## MVP
 * Timecard keeping - Punch in/Punch out. Monday Payroll. Auto Calculate. Add to spreadsheet
