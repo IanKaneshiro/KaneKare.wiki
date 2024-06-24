@@ -20,7 +20,7 @@
 
 
 ## MVP
-* Timecard keeping - Punch in/Punch out. Monday Payroll. Auto Calculate. Add to spreadsheet
+* Timecard keeping - Punch in/Punch out. Monday Payroll. Auto Calculate. Add to spreadsheet. Work week is Sun-Sat
 * Shifts - Caregivers can pick up open shifts and see the schedule for the week.
 
 
