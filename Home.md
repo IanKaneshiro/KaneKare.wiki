@@ -41,5 +41,8 @@
 ## Database Schema
 
 ## Wireframe
+![image](https://github.com/user-attachments/assets/07480274-d874-4254-8097-da7fb6382692)
+
+Here is a rough layout of admin payroll per each user. Adjustments can be made, but this gives us an idea of what it might look like. Should show per week. May need to adjust depending on what is going to make the most sense for admin to view, and how data is collected.
 
 ## Documentation
